@@ -37,7 +37,7 @@ Testimonials (optional)
 2. Units Listing Page
 Grid layout of units:
 Image
-Title (e.g. “Cozy 1 Bedroom – Kilimani”)
+Title (e.g. “Cozy 1 Bedroom – Elgon View”)
 Type (Bedsitter / 1 Bedroom)
 Price per night
 Short description

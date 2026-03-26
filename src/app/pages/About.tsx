@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 import { Heart, Shield, Star, ArrowRight } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 
-const NAIROBI_IMG =
+const ELDORET_IMG =
   'https://images.unsplash.com/photo-1741991109886-90e70988f27b?auto=format&fit=crop&w=1200&q=80';
 
 const INTERIOR_IMG =
@@ -88,13 +88,13 @@ export function About() {
             </h2>
             <div className="flex flex-col gap-5 text-sm leading-relaxed" style={{ color: '#4B5563' }}>
               <p>
-                We noticed a gap in Nairobi's short-stay market: most options were either
+                We noticed a gap in Eldoret's short-stay market: most options were either
                 overpriced hotels with cold, impersonal service, or budget accommodations
                 that fell short on quality. We believed there was a better way.
               </p>
               <p>
                 Hawi Homes was created to bridge that gap — offering beautifully furnished
-                bedsitters and one-bedroom apartments across Nairobi's best neighborhoods,
+                bedsitters and one-bedroom apartments across Eldoret's most convenient neighborhoods,
                 at prices that respect your wallet without compromising on the experience.
               </p>
               <p>
@@ -114,8 +114,8 @@ export function About() {
             style={{ height: 'clamp(300px, 40vw, 480px)' }}
           >
             <ImageWithFallback
-              src={NAIROBI_IMG}
-              alt="Nairobi cityscape"
+              src={ELDORET_IMG}
+              alt="Eldoret city view"
               className="w-full h-full object-cover"
             />
           </motion.div>
@@ -212,7 +212,7 @@ export function About() {
               className="mb-6"
             >
               "We don't just rent apartments. We create the conditions for rest, inspiration,
-              and genuine connection with a city."
+              and genuine connection with Eldoret."
             </blockquote>
             <p className="text-sm" style={{ color: '#A98467', fontWeight: 500 }}>
               — The Hawi Homes Team

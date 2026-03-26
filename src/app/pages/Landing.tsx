@@ -22,7 +22,7 @@ const features = [
     icon: <MapPin size={26} />,
     title: 'Prime Locations',
     description:
-      "Strategically located in Nairobi's best neighborhoods — close to everything you need.",
+      "Strategically located in Eldoret's most convenient neighborhoods — close to everything you need.",
   },
   {
     icon: <DollarSign size={26} />,
@@ -41,21 +41,21 @@ const features = [
 const testimonials = [
   {
     name: 'Sarah M.',
-    location: 'Westlands',
+    location: 'Pioneer',
     rating: 5,
-    text: 'Hawi Homes made my Nairobi stay absolutely memorable. The apartment was spotless, well-furnished, and felt like home from day one.',
+    text: 'Hawi Homes made my Eldoret stay absolutely memorable. The apartment was spotless, well-furnished, and felt like home from day one.',
     initials: 'SM',
   },
   {
     name: 'James K.',
-    location: 'Kilimani',
+    location: 'Elgon View',
     rating: 5,
     text: "The 1-bedroom was exactly as described — cozy, modern, and in a great location. I've stayed twice and will definitely be back!",
     initials: 'JK',
   },
   {
     name: 'Amina O.',
-    location: 'Karen',
+    location: 'Maili Nne',
     rating: 5,
     text: 'I love how responsive the Hawi Homes team is. Booking via WhatsApp was so easy and the unit exceeded my expectations.',
     initials: 'AO',
@@ -89,7 +89,7 @@ export function Landing() {
             className="text-xs uppercase tracking-[0.22em] mb-5"
             style={{ color: '#D4B896' }}
           >
-            Nairobi's Finest Short Stays
+            Eldoret's Finest Short Stays
           </motion.p>
 
           <motion.h1

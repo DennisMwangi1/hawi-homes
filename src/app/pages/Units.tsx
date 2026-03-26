@@ -47,7 +47,7 @@ export function Units() {
             </h1>
             <p className="mt-3 text-sm max-w-lg" style={{ color: '#6B7280' }}>
               Browse our carefully curated selection of bedsitters and 1-bedroom apartments
-              across Nairobi's best neighborhoods.
+              across Eldoret's most convenient neighborhoods.
             </p>
           </motion.div>
         </div>

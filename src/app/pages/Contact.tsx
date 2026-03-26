@@ -143,8 +143,8 @@ export function Contact() {
                   <div>
                     <p className="text-sm" style={{ color: '#2B2B2B', fontWeight: 500 }}>Location</p>
                     <p className="text-xs mt-0.5" style={{ color: '#6B7280' }}>
-                      Nairobi, Kenya<br />
-                      Kilimani · Westlands · Lavington · Kileleshwa · Karen · Parklands
+                      Eldoret, Kenya<br />
+                      Elgon View · Pioneer · Kapsoya · Annex · Maili Nne · Action Area
                     </p>
                   </div>
                 </div>

@@ -21,7 +21,7 @@ export function Footer() {
               className="text-sm mb-6 max-w-xs"
               style={{ color: 'rgba(245,241,235,0.65)', lineHeight: '1.75' }}
             >
-              Comfortable, affordable short-stay apartments in Nairobi's best neighborhoods.
+              Comfortable, affordable short-stay apartments in Eldoret's most convenient neighborhoods.
               Your home away from home.
             </p>
             <div className="flex items-center gap-3">
@@ -129,7 +129,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3 text-sm" style={{ color: 'rgba(245,241,235,0.6)' }}>
                 <MapPin size={14} />
-                Nairobi, Kenya
+                Eldoret, Kenya
               </li>
             </ul>
           </div>
@@ -140,7 +140,7 @@ export function Footer() {
           style={{ borderTop: '1px solid rgba(245,241,235,0.08)', color: 'rgba(245,241,235,0.35)' }}
         >
           <span>© {new Date().getFullYear()} Hawi Homes. All rights reserved.</span>
-          <span>Nairobi, Kenya</span>
+          <span>Eldoret, Kenya</span>
         </div>
       </div>
     </footer>
